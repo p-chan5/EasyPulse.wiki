@@ -1,0 +1,1 @@
+Here we concentrate part of the development history, we dropped support for these settings due to limitations ranging from quality to the little time we have to work on them. However, you can still build them! Keep in mind that in the main branch we host the most accurate ones or at least the ones that have worked well for us.
