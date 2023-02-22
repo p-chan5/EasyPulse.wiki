@@ -1,1 +1,1 @@
-Welcome to the EasyPulse wiki! We are still developing this section, so it will take shape as time progresses.
+Welcome to the EasyPulse wiki! We are still developing this section, so it will take shape as time progresses. We have several ideas in mind about what to include here. Although for now we only have the Archive section. We will be adding more information as new releases are published. I hope it helps.
