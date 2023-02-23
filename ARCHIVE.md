@@ -1,1 +1,15 @@
 Here we concentrate part of the development history, we dropped support for these settings due to limitations ranging from quality to the little time we have to work on them. However, you can still build them! Keep in mind that in the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones or at least the ones that have worked well for us.
+
+## EQUALIZER FREQUENCY RANGES
+
+1|2|3|4|5|6|7|8|9|10
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+20 Hz|40 Hz|80 Hz|160 Hz|320 Hz|640 Hz|1280 Hz|2560 Hz|5120 Hz|10240 Hz
+
+1|2|3|4|5|6|7|8|9|10
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+30 Hz|60 Hz|120 Hz|240 Hz|480 Hz|960 Hz|1920 Hz|3840 Hz|7680 Hz|15360 Hz
+
+1|2|3|4|5|6|7|8|9|10
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+35 Hz|70 Hz|140 Hz|280 Hz|560 Hz|1120 Hz|2240 Hz|4480 Hz|8960 Hz|17920 Hz
