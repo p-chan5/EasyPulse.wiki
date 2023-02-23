@@ -1,1 +1,1 @@
-## Practical equalization using EasyEffects and LSP Parametric Equalizer x32 Stereo (GUI)
+## Practical equalization using LSP Parametric Equalizer x32 Stereo (GUI) in EasyEffects
