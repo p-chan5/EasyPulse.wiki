@@ -1,6 +1,6 @@
 We dropped support for these settings due to limitations ranging from quality to the little time we have to work on them. However, you can still build them! Keep in mind that in the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones or at least the ones that have worked well for us.
 
-## FREQUENCY RANGES
+## FREQUENCY RANGES 📈
 
 1|2|3|4|5|6|7|8|9|10
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
@@ -14,7 +14,7 @@ We dropped support for these settings due to limitations ranging from quality to
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 35 Hz|70 Hz|140 Hz|280 Hz|560 Hz|1120 Hz|2240 Hz|4480 Hz|8960 Hz|17920 Hz
 
-## BAND GAIN
+## BAND GAIN 📊
 
 Name|1|2|3|4|5|6|7|8|9|10
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
@@ -26,7 +26,7 @@ pop|-8.00|-4.00|0.00|-4.00|-8.00|-12.00|-8.00|-4.00|0.00|0.00
 radio|-4.00|-8.00|-12.00|-8.00|-4.00|0.00|-4.00|-8.00|-12.00|-8.00
 vocal|-10.00|-10.00|-10.00|-10.00|-10.00|-8.00|-6.00|-4.00|-2.00|0.00
 
-## LIMITER SETTING
+## LIMITER SETTING 🎭
 
 EasyEffects:
 
@@ -40,7 +40,7 @@ Automatic Leveling|Automatic Smoothing Control (ASC)|Lookahead|Release
 :---:|:---:|:---:|:---:
 Enable|Enable|10.00 ms|1000.00 ms
 
-## HELP LINKS
+## HELP LINKS 🔗
 
 ### Limiter
 
