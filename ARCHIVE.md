@@ -14,7 +14,7 @@ We dropped support for these settings due to limitations ranging from quality to
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 35 Hz|70 Hz|140 Hz|280 Hz|560 Hz|1120 Hz|2240 Hz|4480 Hz|8960 Hz|17920 Hz
 
-## BAND GAIN ACCORDING TO THE NAME
+## BAND GAIN
 
 Name|1|2|3|4|5|6|7|8|9|10
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
