@@ -1,6 +1,6 @@
 Here we concentrate part of the development history, we dropped support for these settings due to limitations ranging from quality to the little time we have to work on them. However, you can still build them! Keep in mind that in the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones or at least the ones that have worked well for us.
 
-## EQUALIZER FREQUENCY RANGES
+## FREQUENCY RANGES
 
 1|2|3|4|5|6|7|8|9|10
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
