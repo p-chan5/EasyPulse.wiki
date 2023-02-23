@@ -39,3 +39,14 @@ PulseEffects:
 Automatic Leveling|Automatic Smoothing Control (ASC)|Lookahead|Release
 :---:|:---:|:---:|:---:
 Enable|Enable|10.00 ms|1000.00 ms
+
+## HELP LINKS
+
+### Limiter
+
+- [Calf Studio Gear | Limiter](https://calf-studio-gear.org/doc/Limiter.html)
+- [LSP | Limiter Stereo](https://lsp-plug.in/?page=manuals&section=limiter_stereo)
+- [FL Studio | Fruity Limiter](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm)
+- [FabFilter Pro-L 2 - Advanced settings](https://www.fabfilter.com/help/pro-l/using/advancedsettings)
+- [FabFilter Pro-L 2 - Oversampling](https://www.fabfilter.com/help/pro-l/using/oversampling)
+- [FabFilter Pro-L 2 - Dithering and noise shaping](https://www.fabfilter.com/help/pro-l/using/dithering)
