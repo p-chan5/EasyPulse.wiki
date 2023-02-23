@@ -1,1 +1,1 @@
-Welcome to the EasyPulse wiki! We are still developing this page, so it will take shape as time progresses. We have several ideas about what to include here, for now we have a couple of pages.
+Welcome to the EasyPulse wiki! We are still developing this section, so it will take shape as time progresses. We have several ideas about what to include here, for now we have a couple of pages.
