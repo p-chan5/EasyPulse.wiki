@@ -5,3 +5,5 @@
 **What is not AutoEq**
 
 **Should you trust him?**
+
+**Differences with this project**
