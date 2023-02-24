@@ -1,0 +1,3 @@
+## MY THOUGHTS ABOUT THE AUTOEQ PROJECT
+
+**What is AutoEq?**
