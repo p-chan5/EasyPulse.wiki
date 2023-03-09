@@ -1,4 +1,4 @@
-We dropped support for these settings due to quality and time constraints, however, you can still build them! Keep in mind that in the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones or at least the ones that have worked well for us.
+We stopped supporting these configurations due to quality and time constraints, however, you can still build them! Note that in the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones, or at least the ones that have worked well for us.
 
 ## FREQUENCY RANGES
 
