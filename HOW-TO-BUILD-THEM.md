@@ -38,13 +38,13 @@ Right
 
 6. Select Auto Gain. Set the following values:
 
-EasyEffects:
+EE:
 
 Target|Reference
 :---:|:---:
 -10.0 dB|Integrated
 
-PulseEffects:
+PE:
 
 Use Geometric Mean|Target|Integrated
 :---:|:---:|:---:
