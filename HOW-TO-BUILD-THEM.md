@@ -1,6 +1,6 @@
 This is a manual process summarized in 12 steps:
 
-1. Add them in the following order: Crossfeed > Equalizer > Loudness > Reverberation > Delay > Auto Gain > Maximizer (reset each to its default values).
+1. Add them in the following order: Crossfeed > Equalizer > Reverberation > Delay > Auto Gain > Maximizer (reset each to its default values).
 
 <img src=https://user-images.githubusercontent.com/123143444/216802921-bbd53003-2f54-477f-8a96-534f4ea7b6fa.png>
 
