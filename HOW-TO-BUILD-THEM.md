@@ -6,7 +6,7 @@ EP
 
 EE
 
-- If your version is `<7.0.0` ignore the steps that talk about multiple instances (2nd and similar).
+- If your version is `<7.0.0` ignore the steps involving multiple instances (2nd and similar).
 
 PE
 
