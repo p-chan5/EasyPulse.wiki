@@ -1,4 +1,8 @@
-This is a manual process summarized in a few steps:
+This guide is up to date with version 0.7.0
+
+**NOTES:**
+
+
 
 ## PULSEFFECTS
 
