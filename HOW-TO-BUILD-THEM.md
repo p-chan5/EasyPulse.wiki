@@ -75,7 +75,7 @@ Target|Reference
 
 8. Turn off Crossfeed > 2nd Equalizer > Loudness > Reverberation > Delay > Autogain
 9. Save as `custom`
-10. Select the 1st Equalizer. Reduce band gain and save each setting according to its name. Load `custom` to start over.
+10. Select 1st Equalizer. Reduce band gain and save each setting according to its name. Load `custom` to start over.
 
 Name|25 Hz|50 Hz|100 Hz|200 Hz|400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
