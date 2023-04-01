@@ -10,7 +10,7 @@ EE
 
 PE
 
--
+- We do not support the Loudness of `MDA.LV2` So skip this step if you are not using [LSP Loudness Compensator Stereo](https://lsp-plug.in/?page=manuals&section=loud_comp_stereo).
 
 ## EASYEFFECTS
 
