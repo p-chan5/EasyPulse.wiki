@@ -67,9 +67,29 @@ rock 🎸️|0.00|0.00|-3.00|-6.00|-9.00|-12.00|-9.00|-6.00|-3.00|0.00
 
 ## EASYEFFECTS
 
-1. Add them in the following order: Crossfeed > Equalizer > Loudness > Reverberation > Delay > Auto Gain > Maximizer (reset each to its default values).
+1. Add them in the following order: Crossfeed > Equalizer > Equalizer > Loudness > Reverberation > Delay > Autogain > Maximizer (reset each to its default values).
 
 <img src=https://user-images.githubusercontent.com/123143444/216802921-bbd53003-2f54-477f-8a96-534f4ea7b6fa.png>
+
+2. Select Crossfeed. Set the following values:
+
+Cutoff|Feed
+:---:|:---:
+2000 Hz|1.0 dB
+
+3. Select the 1st Equalizer. Set the following values:
+
+Bands
+:---:
+10
+
+1|2|3|4|5|6|7|8|9|10
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+25 Hz|50 Hz|100 Hz|200 Hz|400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
+
+Band|Mode|Slope|Quality
+:---:|:---:|:---:|:---:
+All|RLC (MT)|x4|5.00
 
 Split Channels
 :---:
