@@ -38,7 +38,7 @@ Band|Mode|Slope|Quality
 :---:|:---:|:---:|:---:
 All|RLC (MT)|x4|5.00
 
-3. Select 2nd Equalizer. Take the values of 1st and set the following:
+4. Select 2nd Equalizer. Take the values of 1st and set the following:
 
 Split Channels
 :---:
@@ -49,33 +49,33 @@ Channel|25 Hz|50 Hz|100 Hz|200 Hz|400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
 Left|0.00|-3.00|0.00|0.00|3.00|0.00|3.00|0.00|3.00|0.00
 Right|0.00|-3.00|0.00|0.00|0.00|3.00|0.00|3.00|0.00|3.00
 
-4. Select Loudness. Set the following values:
+5. Select Loudness. Set the following values:
 
 Output Volume
 :---:
 -24.0 dB
 
-5. Select Reverberation. Set the following values:
+6. Select Reverberation. Set the following values:
 
 High Frequency Damping|Room Size|Diffusion|Pre Delay|Decay Time|Wet Level|Bass Cut|Treble Cut
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 12800 Hz|Large/smooth|0.00|25.00 ms|0.40 s|-6.0 dB|200 Hz|12800 Hz
 
-6. Select Delay. Set the following values:
+7. Select Delay. Set the following values:
 
 Right
 :---:
 25.00 ms
 
-7. Select Autogain. Set the following values:
+8. Select Autogain. Set the following values:
 
 Target|Reference
 :---:|:---:
 -10.0 dB|Integrated
 
-8. Turn off Crossfeed > 2nd Equalizer > Loudness > Reverberation > Delay > Autogain
-9. Save as `custom`
-10. Select 1st Equalizer. Reduce band gain and save each setting according to its name. Load `custom` to start over.
+9. Turn off Crossfeed > 2nd Equalizer > Loudness > Reverberation > Delay > Autogain
+10. Save as `custom`
+11. Select 1st Equalizer. Reduce band gain and save each setting according to its name. Load `custom` to start over.
 
 Name|25 Hz|50 Hz|100 Hz|200 Hz|400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
