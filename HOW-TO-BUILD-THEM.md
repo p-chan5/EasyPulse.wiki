@@ -1,10 +1,12 @@
-Up to date with version 0.7.0
-
 **NOTES:**
+
+EP
+
+- This guide was written for 0.7.0
 
 EE
 
--
+- If your version is `<7.0.0` ignore the steps that talk about multiple instances (2nd and similar).
 
 PE
 
