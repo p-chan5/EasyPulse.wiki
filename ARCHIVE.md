@@ -1,4 +1,4 @@
-We stopped supporting these configurations due to quality and time constraints, however, you can still build them! Note that in the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones, or at least the ones that have worked well for us.
+We dropped support for these settings due to quality limitations, however you can still build them! Note that on the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones, or at least the ones that have worked well for us.
 
 ## FREQUENCY RANGES
 
@@ -26,15 +26,15 @@ pop|-8.00|-4.00|0.00|-4.00|-8.00|-12.00|-8.00|-4.00|0.00|0.00
 radio|-4.00|-8.00|-12.00|-8.00|-4.00|0.00|-4.00|-8.00|-12.00|-8.00
 vocal|-10.00|-10.00|-10.00|-10.00|-10.00|-8.00|-6.00|-4.00|-2.00|0.00
 
-## LIMITER ADJUSTMENT
+## LIMITER SETTING
 
-EasyEffects:
+EE:
 
 Lookahead|Attack|Release|Auto Leveling (ALR)|ALR Attack|ALR Release|Knee
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 20.00 ms|10.00 ms|20.00 ms|Enable|0.100 ms|1000.00 ms|8.00 dB
 
-PulseEffects:
+PE:
 
 Automatic Leveling|Automatic Smoothing Control (ASC)|Lookahead|Release
 :---:|:---:|:---:|:---:
