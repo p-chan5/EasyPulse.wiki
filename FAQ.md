@@ -1,8 +1,8 @@
-• **With what songs were they achieved?**
+• **What songs did you use?**
 
-I used some that were included in Spotify playlists:
+Some of Spotify playlists:
 
-Electronic Dance Music (EDM)
+EDM
 
 - [Hardwell's Selection](https://open.spotify.com/playlist/6dBUVyjBcjtrSQ0jEURWmS)
 - [Nicky Romero Favorites](https://open.spotify.com/playlist/39a8E52Aai1rHWlL6y7V8I)
