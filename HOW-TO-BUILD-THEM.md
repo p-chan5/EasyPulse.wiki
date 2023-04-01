@@ -38,7 +38,7 @@ Band|Mode|Slope|Quality
 :---:|:---:|:---:|:---:
 All|RLC (MT)|x4|5.00
 
-4. Select 2nd Equalizer. Take the values of 1st and set the following:
+4. Select 2nd Equalizer. Take the same values of 1st and set the following:
 
 Split Channels
 :---:
