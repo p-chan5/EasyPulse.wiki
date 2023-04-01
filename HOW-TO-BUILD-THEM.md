@@ -22,7 +22,7 @@ Cutoff|Feed
 :---:|:---:
 2000 Hz|1.0 dB
 
-3. Select the 1st Equalizer. Set the following values:
+3. Select 1st Equalizer. Set the following values:
 
 Bands
 :---:
@@ -36,7 +36,7 @@ Band|Mode|Slope|Quality
 :---:|:---:|:---:|:---:
 All|RLC (MT)|x4|5.00
 
-3. Select the 2nd Equalizer. Take the values from the 1st one and set the following:
+3. Select 2nd Equalizer. Take the values from 1st and set the following:
 
 Split Channels
 :---:
