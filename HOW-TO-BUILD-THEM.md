@@ -2,11 +2,11 @@
 
 EP
 
-- This guide was written for 0.7.0
+- Up to date with 0.7.0
 
 EE
 
-- If your version is `<7.0.0` ignore the steps involving multiple instances (2nd and similar).
+- If you are using `<7.0.0` ignore the steps involving multiple instances (2nd / 3rd).
 
 PE
 
@@ -38,7 +38,7 @@ Band|Mode|Slope|Quality
 :---:|:---:|:---:|:---:
 All|RLC (MT)|x4|5.00
 
-4. Select 2nd Equalizer. Take the same values of 1st and set the following:
+4. Select 2nd Equalizer. Take the values of 1st and set the following:
 
 Split Channels
 :---:
