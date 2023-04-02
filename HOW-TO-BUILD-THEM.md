@@ -2,15 +2,15 @@
 
 EP
 
-- Up to date with 0.7.0
+- This guide is up to date with 0.7.0
 
 EE
 
-- If you are using `<7.0.0` ignore the steps involving multiple instances (2nd / 3rd).
+- For versions prior to `7.0.0` skip the multi-instance steps (2nd / 3rd).
 
 PE
 
-- `MDA.LV2` Loudness is not compatible. Skip this step if you are not using [LSP Loudness Compensator Stereo](https://lsp-plug.in/?page=manuals&section=loud_comp_stereo).
+- `MDA.LV2` Loudness is not compatible with this guide. Skip this step unless it is [LSP Loudness Compensator Stereo](https://lsp-plug.in/?page=manuals&section=loud_comp_stereo).
 
 ## EASYEFFECTS
 
