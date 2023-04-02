@@ -17,7 +17,7 @@ Lofi
 
 • **Why is Crossfeed at the beginning of the pipeline?**
 
-It is because it affects the stereo signal (by mixing both channels) doing random things that... I still don't understand XD But they tend to alter the behavior of effects like Delay or L/R EQ making them sound weird.
+Because it affects the stereo signal (by mixing both channels) doing random things that... I still don't understand XD But they tend to alter the behavior of effects like Delay or L/R EQ making them sound weird (when you are in front of them).
 
 • **Why is Auto Gain before the Maximizer?**
 
