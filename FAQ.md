@@ -21,6 +21,8 @@ Lofi
 
 • **Why did you replace the Limiter with the Maximizer?**
 
+Both sound weird, but unlike the Maximizer, the Limiter makes you work enough to make it sound even worse :c I don't want to get into any unnecessary technicalities. Just know that dynamics in Linux are screwed (badly treated) by Calf and LSP.
+
 • **Why isn't it possible to have `Split Channels` running on a single Equalizer?**
 
 It is possible, however the result sounds bad! Since a single EQ would have to deal with more than one task at once: cleaning up the signal and boosting it using L/R (that is, it would not have a clear purpose). I came to this conclusion after various tests that seriously affected my mental health :) so unless someone has a different proposal, the solution is an extra EQ running exclusively this feature.
