@@ -30,3 +30,7 @@ Both sound weird, but unlike the Maximizer, the Limiter makes you work enough to
 It is possible, however the result sounds bad! Since a single EQ would have to deal with more than one task at once: cleaning up the signal and boosting it using L/R (that is, it would not have a clear purpose). I came to this conclusion after various tests that seriously affected my mental health :) so unless someone has a different proposal, the solution is an extra EQ running exclusively this feature.
 
 • **Could they be included by default in the application?**
+
+• **It's a good project. Can I collaborate with you?**
+
+Of course! It's always good to work as a team :D Contact me by opening a [New Issue](https://github.com/p-chan5/EasyPulse/issues/new/choose).
