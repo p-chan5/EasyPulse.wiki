@@ -1,3 +1,7 @@
+• **What equipment do you use?**
+
+I use `sony-mdr-zx110` headphones.
+
 • **What songs did you use?**
 
 Some of Spotify playlists:
