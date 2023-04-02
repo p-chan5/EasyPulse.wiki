@@ -17,6 +17,8 @@ Lofi
 
 • **Why is Crossfeed at the beginning of the pipeline?**
 
+It is because it affects the stereo signal (by mixing both channels) doing random things that... I still don't understand XD But they tend to alter the behavior of effects like Delay or L/R EQ making them sound weird.
+
 • **Why is Auto Gain before the Maximizer?**
 
 Because it works as a volume normalizer, that is, it doesn't matter if the volume is low or high enough to break your eardrums o_O it will correct it so that it is not. Just don't think it's capable of clipping peaks above `0 dB` that's the Maximizer's job.
