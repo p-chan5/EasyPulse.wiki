@@ -20,7 +20,7 @@ It is possible, however the result sounds bad! Since a single EQ would have to d
 
 • **Could they be included by default in the application?**
 
-I have worked hard to make it so, however that is the development team's decision, not mine :'c
+I have worked hard to make it so, however that is the development team's decision, not mine :')
 
 • **It's a good project. Can I collaborate with you?**
 
