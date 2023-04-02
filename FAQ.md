@@ -33,6 +33,8 @@ It is possible, however the result sounds bad! Since a single EQ would have to d
 
 • **Could they be included by default in the application?**
 
+I have worked hard to make it so, however that is the development team's decision, not mine :'c
+
 • **It's a good project. Can I collaborate with you?**
 
 Of course! It's always good to work as a team :D Contact me by opening a [New Issue](https://github.com/p-chan5/EasyPulse/issues/new/choose).
