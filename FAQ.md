@@ -19,6 +19,8 @@ Lofi
 
 • **Why is Auto Gain before the Maximizer?**
 
+Because it works as a volume normalizer, that is, it doesn't matter if the volume is low or high enough to break your eardrums o_O it will correct it so that it is not.
+
 • **Why did you replace the Limiter with the Maximizer?**
 
 Both sound weird, but unlike the Maximizer, the Limiter makes you work enough to make it sound even worse :c I don't want to get into any unnecessary technicalities. Just know that dynamics in Linux are screwed (badly treated) by Calf and LSP.
