@@ -2,23 +2,6 @@
 
 I use `sony-mdr-zx110` headphones.
 
-• **What songs did you use?**
-
-Some of Spotify playlists:
-
-EDM
-
-- [Hardwell's Selection](https://open.spotify.com/playlist/6dBUVyjBcjtrSQ0jEURWmS)
-- [Nicky Romero Favorites](https://open.spotify.com/playlist/39a8E52Aai1rHWlL6y7V8I)
-
-K-Pop
-
-- [K-Pop ON!](https://open.spotify.com/playlist/37i9dQZF1DX9tPFwDMOaN1)
-
-Lofi
-
-- [Study lofi](https://open.spotify.com/playlist/0vvXsWCC9xrXsKd4FyS8kM)
-
 • **Why is Crossfeed at the beginning of the pipeline?**
 
 Because it affects the stereo signal (by mixing both channels) doing random things that... I still don't understand XD But they tend to alter the behavior of effects like Delay or L/R EQ making them sound weird (only if it is in front of them).
