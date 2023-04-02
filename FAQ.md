@@ -16,7 +16,7 @@ Both sound weird, but unlike the Maximizer, the Limiter makes you work enough to
 
 • **Why isn't it possible to have `Split Channels` running on a single Equalizer?**
 
-It is possible, however the result sounds bad! Since a single EQ would have to deal with more than one task at once: cleaning up the signal and boosting it using L/R (that is, it would not have a clear purpose). I came to this conclusion after various tests that seriously affected my mental health :) so unless someone has a different proposal, the solution is an extra EQ running exclusively this feature.
+It's possible, but it sounds bad! Since a single EQ would have to deal with more than one task at the same time: cleaning the signal and boosting it using L/R (ie, it would not have a clear purpose). I came to this conclusion after several tests (all failed) that seriously affected my mental health :) so unless someone has a different proposal, the solution is an extra equalizer that takes care of this alone.
 
 • **Could they be included by default in the application?**
 
