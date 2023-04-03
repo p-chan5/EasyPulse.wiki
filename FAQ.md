@@ -12,7 +12,7 @@ Because it works as a volume normalizer, that is, it doesn't matter if the volum
 
 • **Why did you replace the Limiter with the Maximizer?**
 
-Due Automated Level Regulation (ALR), this happens for both limiters (Calf/LSP). You can check this with [my most accurate setting](https://github.com/p-chan5/EasyPulse/wiki/ARCHIVE#limiter-setting).
+Due Automated Level Regulation (ALR), this happens for both limiters (Calf / LSP). Check this out using [my most accurate setting](https://github.com/p-chan5/EasyPulse/wiki/ARCHIVE#limiter-setting).
 
 • **Why isn't it possible to have `Split Channels` running on a single Equalizer?**
 
