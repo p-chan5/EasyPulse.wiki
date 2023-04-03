@@ -4,7 +4,7 @@ I use `sony-mdr-zx110` headphones.
 
 • **Why is Crossfeed at the beginning of the pipeline?**
 
-Because it affects the whole stereo signal (by mixing both channels) doing random things that I still don't understand XD But they tend to alter the behavior of other effects like Delay or L/R EQ making them sound weird (only if this one is in front of them).
+Because it affects the stereo signal (by mixing both channels), which causes Delay or 2nd / 3rd Equalizer to sound weird (only if it's in front of them).
 
 • **Why is Auto Gain before the Maximizer?**
 
@@ -24,4 +24,4 @@ I have worked hard to make it so, however that is the development team's decisio
 
 • **It's a good project! Can I collaborate with you?**
 
-Of course! It's always good to work as a team :D Contact me by opening a [New Issue](https://github.com/p-chan5/EasyPulse/issues/new/choose).
+Of course! I appreciate any help :D Contact me by opening a [New Issue](https://github.com/p-chan5/EasyPulse/issues/new/choose).
