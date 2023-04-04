@@ -2,7 +2,7 @@
 
 EP
 
-- This guide is up to date with 0.7.0
+- This guide is up to date with [0.7.0](https://github.com/p-chan5/EasyPulse/releases/tag/0.7.0)
 
 EE
 
