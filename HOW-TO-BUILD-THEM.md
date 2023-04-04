@@ -10,7 +10,7 @@ EE
 
 PE
 
-- `MDA.LV2` Loudness is not compatible with this guide. Skip this step unless it is [LSP Loudness Compensator Stereo](https://lsp-plug.in/?page=manuals&section=loud_comp_stereo).
+- `MDA.LV2` Loudness is not compatible with our setting. Skip this step unless it is [LSP Loudness Compensator Stereo](https://lsp-plug.in/?page=manuals&section=loud_comp_stereo).
 
 ## EASYEFFECTS
 
