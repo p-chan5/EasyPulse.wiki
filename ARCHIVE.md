@@ -45,8 +45,8 @@ Enable|Enable|10.00 ms|1000.00 ms
 
 ### Limiter
 
-- [Calf Studio Gear | Limiter](https://calf-studio-gear.org/doc/Limiter.html)
 - [LSP | Limiter Stereo](https://lsp-plug.in/?page=manuals&section=limiter_stereo)
+- [Calf Studio Gear | Limiter](https://calf-studio-gear.org/doc/Limiter.html)
 - [FL Studio | Fruity Limiter](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm)
 - [FabFilter Pro-L 2 - Advanced settings](https://www.fabfilter.com/help/pro-l/using/advancedsettings)
 - [FabFilter Pro-L 2 - Oversampling](https://www.fabfilter.com/help/pro-l/using/oversampling)
