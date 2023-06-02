@@ -26,4 +26,4 @@ We have worked hard to make it so, however, that is the dev team's decision, not
 
 • **It's a good project! Can I collaborate with you?**
 
-Sure! Any help is appreciated. Contact me by opening a [New Issue](https://github.com/p-chan5/EasyPulse/issues/new/choose).
+Sure! Any help is appreciated. Contact us by opening a [New Issue](https://github.com/p-chan5/EasyPulse/issues/new/choose).
