@@ -12,7 +12,7 @@ Because it works as a volume normalizer, that is, it doesn't matter if the volum
 
 • **Why did they replace the Limiter with the Maximizer?**
 
-Due Automated Level Regulation (ALR), this happens on both limiters (Calf / LSP). Check this out using [my most accurate setting](https://github.com/p-chan5/EasyPulse/wiki/ARCHIVE#limiter-setting).
+Due Automated Level Regulation (ALR), this happens on both limiters (Calf / LSP). Check this out using [our most accurate setting](https://github.com/p-chan5/EasyPulse/wiki/ARCHIVE#limiter-setting).
 
 • **Why is surround mode not available for PulseEffects users?**
 
