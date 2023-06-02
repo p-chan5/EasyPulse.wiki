@@ -18,7 +18,7 @@ Due Automated Level Regulation (ALR), this happens on both limiters (Calf / LSP)
 
 Because they can't add more than one Equalizer (multiple-instance).
 
-In the past, We tried to make it possible (using only one), however, the result was not the same... We are so sorry! (⌣̩̩́_⌣̩̩̀)
+In the past, we tried to make it possible with just one, however, the result was not to our liking. We are so sorry!
 
 • **Could they be included by default in the application?**
 
