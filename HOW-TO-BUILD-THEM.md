@@ -2,11 +2,14 @@
 
 EP
 
-- Up to date with [0.10.0](https://github.com/p-chan5/EasyPulse/releases/latest)
+- Up to date with [0.11.0](https://github.com/p-chan5/EasyPulse/releases/latest)
 
 EE
 
-- For versions prior to `7.0.0` skip the multi-instance steps (2nd / 3rd Equalizer).
+- For versions prior to:
+
+  - `7.0.0` skip the multi-instance steps (2nd / 3rd Equalizer).
+  - `7.0.5` skip the Level Meter step.
 
 PE
 
@@ -14,7 +17,7 @@ PE
 
 ## EASYEFFECTS
 
-1. Add them in the following order: Crossfeed > Loudness > 1st Equalizer > Bass Enhancer > 2nd Equalizer > 3rd Equalizer > Reverberation > Stereo Tools > Autogain > Maximizer (reset each to its default values).
+1. Add them in the following order: Crossfeed > Loudness > 1st Equalizer > Bass Enhancer > 2nd Equalizer > 3rd Equalizer > Compressor > Reverberation > Stereo Tools > Autogain > Limiter > Level Meter (reset each to its default values).
 
 <img src=https://user-images.githubusercontent.com/123143444/216802921-bbd53003-2f54-477f-8a96-534f4ea7b6fa.png>
 
@@ -50,13 +53,13 @@ Enable
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|Bell|RLC (MT)|x1|400 Hz|1.25
-2|Bell|RLC (MT)|x1|800 Hz|1.00
-3|Bell|RLC (MT)|x1|1600 Hz|1.25
-4|Bell|RLC (MT)|x1|3200 Hz|1.00
-5|Bell|RLC (MT)|x1|6400 Hz|1.25
+1|Bell|RLC (MT)|x1|480 Hz|1.25
+2|Bell|RLC (MT)|x1|960 Hz|1.00
+3|Bell|RLC (MT)|x1|1920 Hz|1.25
+4|Bell|RLC (MT)|x1|3840 Hz|1.00
+5|Bell|RLC (MT)|x1|7680 Hz|1.25
 
-400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz
+480 Hz|960 Hz|1920 Hz|3840 Hz|7680 Hz
 :---:|:---:|:---:|:---:|:---:
 3.00|-0.50|3.00|-0.50|3.00
 
@@ -64,13 +67,13 @@ Enable
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|Bell|RLC (MT)|x1|800 Hz|1.25
-2|Bell|RLC (MT)|x1|1600 Hz|1.00
-3|Bell|RLC (MT)|x1|3200 Hz|1.25
-4|Bell|RLC (MT)|x1|6400 Hz|1.00
-5|Bell|RLC (MT)|x1|12800 Hz|1.25
+1|Bell|RLC (MT)|x1|960 Hz|1.25
+2|Bell|RLC (MT)|x1|1920 Hz|1.00
+3|Bell|RLC (MT)|x1|3840 Hz|1.25
+4|Bell|RLC (MT)|x1|7680 Hz|1.00
+5|Bell|RLC (MT)|x1|15360 Hz|1.25
 
-800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
+960 Hz|1920 Hz|3840 Hz|7680 Hz|15360 Hz
 :---:|:---:|:---:|:---:|:---:
 3.00|-0.50|3.00|-0.50|3.00
 
@@ -88,13 +91,13 @@ Enable
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|Bell|RLC (MT)|x1|400 Hz|1.50
-2|Bell|RLC (MT)|x1|800 Hz|1.00
-3|Bell|RLC (MT)|x1|1600 Hz|1.50
-4|Bell|RLC (MT)|x1|3200 Hz|1.00
-5|Bell|RLC (MT)|x1|6400 Hz|1.50
+1|Bell|RLC (MT)|x1|480 Hz|1.50
+2|Bell|RLC (MT)|x1|960 Hz|1.00
+3|Bell|RLC (MT)|x1|1920 Hz|1.50
+4|Bell|RLC (MT)|x1|3840 Hz|1.00
+5|Bell|RLC (MT)|x1|7680 Hz|1.50
 
-400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz
+480 Hz|960 Hz|1920 Hz|3840 Hz|7680 Hz
 :---:|:---:|:---:|:---:|:---:
 6.00|-1.00|6.00|-1.00|6.00
 
@@ -102,23 +105,31 @@ Enable
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|Bell|RLC (MT)|x1|800 Hz|1.50
-2|Bell|RLC (MT)|x1|1600 Hz|1.00
-3|Bell|RLC (MT)|x1|3200 Hz|1.50
-4|Bell|RLC (MT)|x1|6400 Hz|1.00
-5|Bell|RLC (MT)|x1|12800 Hz|1.50
+1|Bell|RLC (MT)|x1|960 Hz|1.50
+2|Bell|RLC (MT)|x1|1920 Hz|1.00
+3|Bell|RLC (MT)|x1|3840 Hz|1.50
+4|Bell|RLC (MT)|x1|7680 Hz|1.00
+5|Bell|RLC (MT)|x1|15360 Hz|1.50
 
-800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
+960 Hz|1920 Hz|3840 Hz|7680 Hz|15360 Hz
 :---:|:---:|:---:|:---:|:---:
 6.00|-1.00|6.00|-1.00|6.00
 
-7. Select Reverberation. Set the following values:
+7. Select Compressor. Set the following values:
+
+> Compressor
+
+Mode|Attack Time|Attack Threshold|Ratio|Knee
+:---:|:---:|:---:|:---:|:---:
+Upward|0.00 ms|0.0 dB|1.50|0.0 dB
+
+8. Select Reverberation. Set the following values:
 
 High Frequency Damping|Room Size|Diffusion|Pre Delay|Decay Time|Wet Level|Bass Cut|Treble Cut
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 12800 Hz|Large/smooth|0.00|25.00 ms|0.40 s|-6.0 dB|200 Hz|12800 Hz
 
-8. Select Stereo Tools. Set the following values:
+9. Select Stereo Tools. Set the following values:
 
 > Stereo Matrix
 
@@ -132,14 +143,20 @@ Delay L/R
 :---:
 20.00 ms
 
-9. Select Autogain. Set the following values:
+10. Select Autogain. Set the following values:
 
 Target|Reference
 :---:|:---:
 -10.0 dB|Integrated
 
-10. Turn off Crossfeed > Loudness > Bass Enhancer > 2nd Equalizer > 3rd Equalizer > Reverberation > Stereo Tools > Autogain
-11. Select 1st Equalizer. Set the following values and save as `New Preset` (reset to start over):
+11. Select Limiter. Set the following values:
+
+Lookahead|Attack|Release|Stereo Link|Auto Leveling (ALR)|ALR Attack|ALR Release|Knee
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+20.00 ms|20.00 ms|20.00 ms|0.00 %|Enable|0.100 ms|1000.00 ms|12.00 dB
+
+12. Turn off Crossfeed > Loudness > Bass Enhancer > 2nd Equalizer > 3rd Equalizer > Compressor > Reverberation > Stereo Tools > Autogain > Level Meter
+13. Select 1st Equalizer. Set the following values and save as `New Preset` (reset to start over):
 
 > classical 🎻️
 
@@ -155,29 +172,6 @@ Bands
 :---:
 -18.00
 
-> custom 🎨
-
-Bands
-:---:
-10
-
-#|Type|Mode|Slope|Frequency|Quality
-:---:|:---:|:---:|:---:|:---:|:---:
-1|Bell|RLC (MT)|x4|25 Hz|5.00
-2|Bell|RLC (MT)|x4|50 Hz|5.00
-3|Bell|RLC (MT)|x4|100 Hz|5.00
-4|Bell|RLC (MT)|x4|200 Hz|5.00
-5|Bell|RLC (MT)|x4|400 Hz|5.00
-6|Bell|RLC (MT)|x4|800 Hz|5.00
-7|Bell|RLC (MT)|x4|1600 Hz|5.00
-8|Bell|RLC (MT)|x4|3200 Hz|5.00
-9|Bell|RLC (MT)|x4|6400 Hz|5.00
-10|Bell|RLC (MT)|x4|12800 Hz|5.00
-
-25 Hz|50 Hz|100 Hz|200 Hz|400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-0.00|0.00|0.00|0.00|0.00|0.00|0.00|0.00|0.00|0.00
-
 > edm 🎹
 
 Bands
@@ -186,12 +180,12 @@ Bands
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|High Shelf|LRX (MT)|x1|140 Hz|0.00
-2|High Shelf|LRX (MT)|x1|4480 Hz|0.00
+1|Low Shelf|LRX (MT)|x1|140 Hz|0.00
+2|Low Shelf|LRX (MT)|x1|4480 Hz|0.00
 
 140 Hz|4480 Hz
 :---:|:---:
--12.00|12.00
+12.00|-12.00
 
 > hifi 💥️
 
@@ -201,12 +195,12 @@ Bands
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|High Shelf|LRX (MT)|x1|140 Hz|0.00
-2|High Shelf|LRX (MT)|x1|4480 Hz|0.00
+1|Low Shelf|LRX (MT)|x1|140 Hz|0.00
+2|Low Shelf|LRX (MT)|x1|4480 Hz|0.00
 
 140 Hz|4480 Hz
 :---:|:---:
--18.00|18.00
+18.00|-18.00
 
 > kpop 🎤️
 
@@ -252,7 +246,7 @@ Bands
 
 ## PULSEFFECTS
 
-1. Sort them in the following order: Crossfeed > Loudness Compensator > Equalizer > Bass Enhancer > Reverberation > Stereo Tools > Auto Gain > Maximizer (reset each to its default values).
+1. Sort them in the following order: Crossfeed > Loudness Compensator > Equalizer > Bass Enhancer > Compressor > Reverberation > Stereo Tools > Auto Gain > Limiter (reset each to its default values).
 
 <img src=https://user-images.githubusercontent.com/123143444/216802921-bbd53003-2f54-477f-8a96-534f4ea7b6fa.png>
 
@@ -274,13 +268,21 @@ Blend Harmonics|Amount|Harmonics|Scope|Floor
 :---:|:---:|:---:|:---:|:---:
 -10|-6.0 dB|10.0|250 Hz|Enable / 120 Hz
 
-5. Select Reverberation. Set the following values:
+5. Select Compressor. Set the following values:
+
+> Compressor
+
+Compression Mode|Attack|Threshold|Ratio|Knee
+:---:|:---:|:---:|:---:|:---:
+Upward|0.00 ms|0.0 dB|1.50|0.00 dB
+
+6. Select Reverberation. Set the following values:
 
 Diffusion|Room Size|High Frequency Damping|Pre Delay|Decay Time|Amount|Bass Cut|Treble Cut
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 0.00|Large/smooth|12800 Hz|25.00 ms|0.40 s|-6.0 dB|200 Hz|12800 Hz
 
-6. Select Stereo Tools. Set the following values:
+7. Select Stereo Tools. Set the following values:
 
 > Channels
 
@@ -294,14 +296,20 @@ Delay L/R
 :---:
 20.00 ms
 
-7. Select Auto Gain. Set the following values:
+8. Select Auto Gain. Set the following values:
 
 Use Geometric Mean|Target|Integrated
 :---:|:---:|:---:
 Disable|-10.0 dB|100
 
-8. Turn off Crossfeed > Loudness Compensator > Bass Enhancer > Reverberation > Stereo Tools > Auto Gain
-9. Select Equalizer. Set the following values and save as `New Preset` (reset to start over):
+9. Select Limiter. Set the following values:
+
+Automatic Leveling|Automatic Smooting Control (ASC)
+:---:|:---:
+Enable|Enable
+
+10. Turn off Crossfeed > Loudness Compensator > Bass Enhancer > Compressor > Reverberation > Stereo Tools > Auto Gain
+11. Select Equalizer. Set the following values and save as `New Preset` (reset to start over):
 
 > classical 🎻️
 
@@ -317,29 +325,6 @@ Bands
 :---:
 -18.00
 
-> custom 🎨
-
-Bands
-:---:
-10
-
-#|Type|Mode|Slope|Frequency|Quality
-:---:|:---:|:---:|:---:|:---:|:---:
-1|Bell|RLC (MT)|x4|25 Hz|5.00
-2|Bell|RLC (MT)|x4|50 Hz|5.00
-3|Bell|RLC (MT)|x4|100 Hz|5.00
-4|Bell|RLC (MT)|x4|200 Hz|5.00
-5|Bell|RLC (MT)|x4|400 Hz|5.00
-6|Bell|RLC (MT)|x4|800 Hz|5.00
-7|Bell|RLC (MT)|x4|1600 Hz|5.00
-8|Bell|RLC (MT)|x4|3200 Hz|5.00
-9|Bell|RLC (MT)|x4|6400 Hz|5.00
-10|Bell|RLC (MT)|x4|12800 Hz|5.00
-
-25 Hz|50 Hz|100 Hz|200 Hz|400 Hz|800 Hz|1600 Hz|3200 Hz|6400 Hz|12800 Hz
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-0.00|0.00|0.00|0.00|0.00|0.00|0.00|0.00|0.00|0.00
-
 > edm 🎹
 
 Bands
@@ -348,12 +333,12 @@ Bands
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|High Shelf|LRX (MT)|x1|140 Hz|0.00
-2|High Shelf|LRX (MT)|x1|4480 Hz|0.00
+1|Low Shelf|LRX (MT)|x1|140 Hz|0.00
+2|Low Shelf|LRX (MT)|x1|4480 Hz|0.00
 
 140 Hz|4480 Hz
 :---:|:---:
--12.00|12.00
+12.00|-12.00
 
 > hifi 💥️
 
@@ -363,12 +348,12 @@ Bands
 
 #|Type|Mode|Slope|Frequency|Quality
 :---:|:---:|:---:|:---:|:---:|:---:
-1|High Shelf|LRX (MT)|x1|140 Hz|0.00
-2|High Shelf|LRX (MT)|x1|4480 Hz|0.00
+1|Low Shelf|LRX (MT)|x1|140 Hz|0.00
+2|Low Shelf|LRX (MT)|x1|4480 Hz|0.00
 
 140 Hz|4480 Hz
 :---:|:---:
--18.00|18.00
+18.00|-18.00
 
 > kpop 🎤️
 
