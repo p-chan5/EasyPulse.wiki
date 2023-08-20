@@ -1,5 +1,3 @@
-We dropped support for these settings due to quality limitations, however you can still build them! Note that on the [main branch](https://github.com/p-chan5/EasyPulse) we host the most accurate ones, or at least the ones that have worked well for us.
-
 ## FREQUENCY RANGES
 
 1|2|3|4|5|6|7|8|9|10
